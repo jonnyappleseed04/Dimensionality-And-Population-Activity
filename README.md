@@ -1,0 +1,2 @@
+# Our initial research question
+To what extent can high-dimensional neural population activity be represented in a low-dimensional state space, and how does that representation vary across visual stimulus conditions?
